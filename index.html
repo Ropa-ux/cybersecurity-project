@@ -1,0 +1,64 @@
+w<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>UCS</h2>
+    <ul>
+      <li>📊 Dashboard</li>
+      <li>🖥 Devices</li>
+      <li>⚠️ Threat Logs</li>
+      <li>📑 Reports</li>
+      <li>⚙ Settings</li>
+    </ul>
+  </aside>
+
+  <!-- Main content -->
+  <div class="main">
+    <header>
+      <h1>Unified Cybersecurity System</h1>
+      <p>Threat Detection & IoT Security</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Total Packets</h3>
+        <p id="packets-count">1,234</p>
+      </div>
+      <div class="card danger">
+        <h3>Detected Threats</h3>
+        <p id="threats-count">12</p>
+      </div>
+      <div class="card safe">
+        <h3>Active Devices</h3>
+        <p id="devices-count">8</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Traffic Overview</h2>
+      <canvas id="trafficChart"></canvas>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Alerts</h2>
+      <ul id="alert-list">
+        <li>No threats detected</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2025 Unified Cybersecurity System | Project by Natasha and Tanyaradzwa</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
