@@ -1,0 +1,2 @@
+learning_rate,dropout_rate,dense_units,conv_layers,batch_size,test_accuracy,test_f1,test_loss,training_time,epochs_trained
+0.0005,0.3,"[256, 128]","[128, 256, 512]",128,0.9903901377861266,0.9901876159855332,0.042913246899843216,4249.997254610062,26
